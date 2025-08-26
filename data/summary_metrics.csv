@@ -1,0 +1,4 @@
+metric,campaign1_value,campaign1_count,campaign1_total,campaign2_value,campaign2_count,campaign2_total
+click_through_rate,0.22,11,50,0.06,3,50
+credential_submit_rate,0.06,3,50,0.02,1,50
+report_rate,0.12,6,50,0.38,19,50

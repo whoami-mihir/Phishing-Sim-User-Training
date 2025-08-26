@@ -1,0 +1,11 @@
+{
+  "name": "C1 - Baseline - Payroll Direct Deposit Update",
+  "launch_date": "2025-07-22T10:00:00Z",
+  "template": "email_template_payroll.html",
+  "landing_page": "landing_page_notice.html",
+  "smtp_profile": "lab-smtp",
+  "group": "Lab Users (50)",
+  "redirect_url": "https://intranet.northbridge.example/safe-notice",
+  "tracking": true,
+  "notes": "Baseline measure for CTR and credentials submit rate across mixed departments."
+}

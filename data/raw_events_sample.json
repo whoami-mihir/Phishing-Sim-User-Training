@@ -1,0 +1,12 @@
+[
+  {"ts":"2025-07-22T10:05:12Z","campaign":"C1","user":"alex.hayes@northbridge.example","event":"CLICK","ip":"198.51.100.21"},
+  {"ts":"2025-07-22T10:05:44Z","campaign":"C1","user":"alex.hayes@northbridge.example","event":"LANDING","ip":"198.51.100.21"},
+  {"ts":"2025-07-22T10:06:10Z","campaign":"C1","user":"alex.hayes@northbridge.example","event":"SUBMIT","ip":"198.51.100.21"},
+  {"ts":"2025-07-22T10:10:03Z","campaign":"C1","user":"emma.cho@northbridge.example","event":"CLICK","ip":"203.0.113.17"},
+  {"ts":"2025-07-22T10:14:52Z","campaign":"C1","user":"felix.santos@northbridge.example","event":"CLICK","ip":"203.0.113.44"},
+  {"ts":"2025-07-22T10:20:29Z","campaign":"C1","user":"grace.iyer@northbridge.example","event":"REPORT","ip":"198.51.100.33"},
+  {"ts":"2025-07-22T11:01:07Z","campaign":"C1","user":"isabel.ross@northbridge.example","event":"REPORT","ip":"203.0.113.56"},
+  {"ts":"2025-08-18T14:06:11Z","campaign":"C2","user":"cameron.lee@northbridge.example","event":"CLICK","ip":"198.51.100.12"},
+  {"ts":"2025-08-18T14:08:40Z","campaign":"C2","user":"liam.douglas@northbridge.example","event":"REPORT","ip":"203.0.113.88"},
+  {"ts":"2025-08-18T14:22:16Z","campaign":"C2","user":"riley.smith@northbridge.example","event":"SUBMIT","ip":"198.51.100.77"}
+]

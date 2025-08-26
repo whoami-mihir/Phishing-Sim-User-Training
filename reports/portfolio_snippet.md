@@ -1,0 +1,2 @@
+**Phishing Sim & Awareness (Portfolio-Ready):**  
+I designed a phishing simulation using a payroll-themed lure and targeted a 50-user test cohort. Baseline results showed CTR 22% and credential submits 6%. I delivered a micro-learning module to impacted users, then repeated the simulation four weeks later. The follow-up improved CTR to 6%, reduced credential submits to 2%, and raised report rate to 38%. I tracked all outcomes, generated an executive summary, and created the results chart for stakeholder updates.

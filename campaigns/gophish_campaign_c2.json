@@ -1,0 +1,11 @@
+{
+  "name": "C2 - Follow-up - Payroll Statement Verification",
+  "launch_date": "2025-08-18T14:00:00Z",
+  "template": "email_template_payroll.html",
+  "landing_page": "landing_page_notice.html",
+  "smtp_profile": "lab-smtp",
+  "group": "Lab Users (50)",
+  "redirect_url": "https://intranet.northbridge.example/safe-notice",
+  "tracking": true,
+  "notes": "Post-training measurement. Similar theme, altered pretext and sender display."
+}
